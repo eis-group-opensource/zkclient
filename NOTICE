@@ -1,0 +1,13 @@
+Copyright 2010 the original author or authors.
+Licensed under the Apache License, Version 2.0 (the "License");
+http://www.apache.org/licenses/LICENSE-2.0
+
+Original project: zkclient - https://github.com/sgroschupf/zkclient
+
+------------------------------------------------------------------
+Modifications made by EIS Group:
+- zkclient memory fix
+- Possible concurrency bug in DLQ / deadlock fix
+- Disaster recovery for Genesis Zookeeper 
+
+https://github.com/eis-group-opensource/zkclient
